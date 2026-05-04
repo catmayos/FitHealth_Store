@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>FitHealth Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💙 FitHealth Store</h1>
+    <p>Alat & Suplemen Fitness Premium</p>
+</header>
+
+<!-- SEARCH + FILTER -->
+<div class="top-bar">
+    <input type="text" id="search" placeholder="Cari produk..." onkeyup="renderProducts()">
+
+    <div class="filters">
+        <button onclick="setFilter('all')">Semua</button>
+        <button onclick="setFilter('supplement')">Suplemen</button>
+        <button onclick="setFilter('equipment')">Alat Gym</button>
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<section id="product-list" class="products"></section>
+
+<!-- CART -->
+<div class="cart">
+    <h2>🛒 Keranjang</h2>
+    <div id="cart-items"></div>
+    <h3>Total: Rp <span id="total">0</span></h3>
+    <button class="checkout" onclick="checkout()">Checkout</button>
+</div>
+
+<!-- TOAST -->
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
